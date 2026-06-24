@@ -27,13 +27,6 @@ I'm Nanthakumar, a Full Stack Developer with 3.5+ years of experience building s
 6. **DevOps**: Docker for containerization and consistent deployment across environments.
 7. **Domain Expertise**: ONDC/3PL logistics platforms, debt collection CRMs, and Amazon seller SaaS tools.
 
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| ONDC Logistics Platform | 3PL integration platform for India's Open Network for Digital Commerce | Node.js, MySQL, Kafka |
-| Debt Collection CRM | CRM system for collections workflow management | Node.js, TypeScript, PostgreSQL |
-| Amazon Seller SaaS | SaaS tools for Amazon marketplace sellers | React, Node.js, MongoDB |
 
 | Languages | Frontend | Backend | Databases & Data | Integrations | DevOps & Tools |
 |---|---|---|---|---|---|
