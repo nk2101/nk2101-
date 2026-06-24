@@ -37,5 +37,5 @@ I'm Nanthakumar, a Full Stack Developer with 3.5+ years of experience building s
 
 ## 📫 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-url)
-[![Portfolio](https://img.shields.io/badge/-PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](your-portfolio-url)
+[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nanthakumar-m-63029a167/)
+[![Portfolio](https://img.shields.io/badge/-PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nanthakumar-full-stack-developer.lovable.app)
